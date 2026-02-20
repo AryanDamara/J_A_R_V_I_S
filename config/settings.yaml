@@ -1,0 +1,26 @@
+# ──────────────────────────────────────────────
+# J.A.R.V.I.S. Phase 1 — Configuration
+# ──────────────────────────────────────────────
+
+# Push-to-talk hotkey
+# Options: right_cmd, left_cmd, right_alt, left_alt, right_ctrl, left_ctrl, f5-f8
+hotkey: right_cmd
+
+# Audio capture
+sample_rate: 16000
+
+# Whisper STT model
+# Options: tiny, base, small, medium, large
+# Smaller = faster, larger = more accurate
+whisper_model: base
+
+# Text-to-speech
+tts_enabled: true
+tts_voice: Samantha    # macOS voice name (try: say -v '?' to list all)
+tts_rate: 200          # words per minute
+
+# Filler words to strip from transcriptions (leave empty to use defaults)
+# filler_words:
+#   - um
+#   - uh
+#   - like
